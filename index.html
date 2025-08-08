@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAV Archery - Unleash Your Inner Warrior</title>
+    <meta name="description" content="Premium archery training academy with Olympic-level coaching and state-of-the-art facilities">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="src/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<script async src="https://unpkg.com/three@0.132.2/build/three.min.js"></script>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Floating Navbar -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="navbar-container">
+            <a href="#" class="logo" aria-label="DAV Archery Home" title="DAV Archery">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2V5" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M12 19V22" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+ <path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z" fill="currentColor" stroke-width="2"/>
+ <path d="M7.05029 7.05029L4.22188 4.22188" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M19 12H22" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M2 12H5" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M16.9497 7.05029L19.7781 4.22188" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M4.22183 19.7782L7.05024 16.9498" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M7.05029 7.05029L4.22188 4.22188" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M19.7781 19.7782L16.9497 16.9498" fill="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z" fill="currentColor" stroke-width="2"/>
+                </svg>
+                <span>DAV Archery</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link" aria-current="page">Home</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <img class="theme-icon" src="src/dark-mode.png" alt="Dark Mode Icon" loading="lazy">
+                </button>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Unleash Your Inner Warrior</h1>
+            <p class="hero-subtitle">Precision, Discipline, Legacy</p>
+            <a href="#programs" class="cta-button">Explore Programs</a>
+        </div>
+
+        <!-- Container for 3D Scene -->
+        <div id="three-container"></div>
+        
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- Trusted Brands Strip -->
+    <section class="brands-strip" aria-label="Our achievements">
+        <div class="brands-container">
+            <div class="brand-item">
+ <img src="src/olmy.png" alt="Olympics" loading="lazy">            </div>
+            <div class="brand-item">
+ <img src="src/olmy.png" alt="World Archery" loading="lazy">            </div>
+            <div class="brand-item">
+ <img src="src/olmy.png" alt="Asian Games" loading="lazy">            </div>
+            <div class="brand-item">
+ <img src="src/olmy.png" alt="Commonwealth Games" loading="lazy">            </div>
+            <div class="brand-item">
+ <img src="src/olmy.png" alt="National Champion" loading="lazy">            </div>
+            <div class="brand-item">
+                <img src="https://via.placeholder.com/100x40/transparent?text=Olympics" alt="Olympics" loading="lazy">
+            </div>
+            <div class="brand-item">
+                <img src="https://via.placeholder.com/100x40/transparent?text=World+Archery" alt="World Archery" loading="lazy">
+            </div>
+            <div class="brand-item">
+                <img src="https://via.placeholder.com/100x40/transparent?text=Asian+Games" alt="Asian Games" loading="lazy">
+            </div>
+            <div class="brand-item">\n
+            <div class="brand-item">\n
+ <img src="src/olmy.png" alt="Asian Games Medalist" loading="lazy">\n
+ <p>Asian Games Medalist</p>
+ </div>\n
+            <div class="brand-item">\n
+ <img src="src/olmy.png" alt="Commonwealth Gold" loading="lazy">\n
+ <p>Commonwealth Gold</p>
+ </div>\n
+            <div class="brand-item">\n
+ <img src="src/olmy.png" alt="National Champion" loading="lazy">\n
+ <p>National Champion</p>
+ </div>\n
+            <div class="brand-item">\n
+ <img src="src/olmy.png" alt="Olympic Champion" loading="lazy">\n
+ <p>Olympic Champion</p>
+ </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="section-header">
+            <h2 class="section-title">Our Achievements</h2>
+            <p class="section-subtitle">A legacy of excellence in archery</p>
+        </div>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-icon">🏅</div>
+                <h3 class="achievement-title">100+ National Medals</h3>
+                <p class="achievement-text">Our students have dominated national championships across all age groups.</p>
+                <span class="achievement-badge">Elite</span>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🌍</div>
+                <h3 class="achievement-title">International Recognition</h3>
+                <p class="achievement-text">15 students represented India in international competitions last year.</p>
+                <span class="achievement-badge">Global</span>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🎯</div>
+                <h3 class="achievement-title">Olympic Trials</h3>
+                <p class="achievement-text">3 of our athletes qualified for Olympic trials in the last cycle.</p>
+                <span class="achievement-badge">Prestige</span>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">📈</div>
+                <h3 class="achievement-title">95% Success Rate</h3>
+                <p class="achievement-text">Students who complete our program achieve competitive results.</p>
+                <span class="achievement-badge">Proven</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Highlights -->
+    <section class="features" id="programs">
+        <div class="section-header">
+            <h2 class="section-title">Our Programs</h2>
+            <p class="section-subtitle">Tailored training for every level</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">🎯</span>
+                <h3 class="feature-title">Olympic-Level Training</h3>
+                <p class="feature-text">Learn from certified coaches who have trained Olympic athletes. Master the ancient art with modern techniques and precision equipment.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🏆</span>
+                <h3 class="feature-title">100+ National Medals</h3>
+                <p class="feature-text">Our students have won over 100 medals in national competitions, establishing DAV Archery as India's premier training academy.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">⚡</span>
+                <h3 class="feature-title">State-of-Art Facility</h3>
+                <p class="feature-text">Train in world-class indoor and outdoor ranges equipped with the latest technology and safety standards for optimal learning.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🌟</span>
+                <h3 class="feature-title">Holistic Development</h3>
+                <p class="feature-text">Beyond technique, we nurture discipline, focus, and mental strength rooted in Indian traditions of warrior training.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky CTA Bar -->
+    <div class="sticky-cta" id="stickyCTA">
+ <button class="close-button" aria-label="Close Call to Action Bar">X</button>
+ <span class="sticky-cta-text">Join DAV Archery and become a legend.</span>
+        <button class="sticky-cta-btn">Enroll Now</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">\n
+                    <path d="M12 2V5" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M12 19V22" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M19 12H22" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M2 12H5" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M16.9497 7.05029L19.7781 4.22188" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M4.22183 19.7782L7.05024 16.9498" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M7.05029 7.05029L4.22188 4.22188" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M19.7781 19.7782L16.9497 16.9498" fill="currentColor" stroke-width="2" stroke-linecap="round"/>\n
+                    <path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z" fill="currentColor" stroke-width="2"/>\n
+                </svg>
+                <span>DAV Archery</span>
+            </div>
+            <div class="footer-links">
+                <a href="#about" class="footer-link">About</a>
+                <a href="#terms" class="footer-link">Terms</a>
+                <a href="#privacy" class="footer-link">Privacy</a>
+                <a href="https://instagram.com" class="footer-link" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://youtube.com" class="footer-link" target="_blank" rel="noopener">YouTube</a>
+            </div>
+            <div class="footer-copyright">
+                © 2025 DAV Archery Academy. Crafting legends since tradition began.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/three-scene.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
